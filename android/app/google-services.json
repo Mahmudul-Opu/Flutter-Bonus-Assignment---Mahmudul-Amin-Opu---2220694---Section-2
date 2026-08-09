@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "888292014493",
+    "project_id": "cse464-bonus-assignment",
+    "storage_bucket": "cse464-bonus-assignment.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:888292014493:android:5ba6e87de730fa2e4d9774",
+        "android_client_info": {
+          "package_name": "com.example.summer_iub_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzaxNHZM-OmgbOeX14FU_oZv6tmd8XyxU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
